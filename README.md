@@ -42,15 +42,10 @@ $ pip install -e /path/to/aiida-optimade
 
 ### Development
 
-For developers, there is a special setuptools extra `dev`, which can be installed by:
+For developers, you must `git clone` the repository rather than installing from PyPI, since data files needed for testing may not be included in the PyPI installation. Install the special setuptools extra `dev` from your local clone:
 
 ```shell
-$ pip install aiida-optimade[dev]
-```
-
-or
-
-```shell
+$ git clone https://github.com/aiidateam/aiida-optimade
 $ pip install -e /path/to/aiida-optimade[dev]
 ```
 
